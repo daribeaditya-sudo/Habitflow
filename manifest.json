@@ -1,0 +1,10 @@
+{
+  "name": "HabitFlow \u2014 Habit Tracker",
+  "short_name": "HabitFlow",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#090b12",
+  "theme_color": "#090b12",
+  "description": "A premium daily habit tracker",
+  "icons": []
+}
